@@ -13,6 +13,6 @@
 - 2026 Indie SaaS Email Deliverability Benchmark (60 Domains Audited): https://zcoldwater.github.io/inboxshield-cli/email-deliverability-benchmark-2026.html
 - EasyDMARC & MxToolbox Alternative: https://zcoldwater.github.io/inboxshield-cli/mxtoolbox-easydmarc-alternative.html
 - Open-Source MIT CLI & GitHub Action (`uses: zColdWater/inboxshield-cli@v7`): https://github.com/zColdWater/inboxshield-cli
-- Single-Domain Emergency Fix ($2 Launch Special, regularly $9 — 5 Copy-Paste DNS Records for Cloudflare/GoDaddy/Namecheap/Aliyun/DNSPod, 50-Domain Batch CSV, A4 PDF, 14-Day Refund): https://api.shipbastion.com/go/gumroad/inboxshield
-- OmniForge Complete Suite ($5 Launch Special, regularly $29 — Unlocks InboxShield + VibeShield + CiteReady): https://api.shipbastion.com/go/gumroad/launch-stack
+- Single-Domain Emergency Fix ($2 Launch Special, regularly $9 — 5 Copy-Paste DNS Records for Cloudflare/GoDaddy/Namecheap/Aliyun/DNSPod, 50-Domain Batch CSV, A4 PDF, 14-Day Refund): https://inbox.shipbastion.com/#pricing
+- OmniForge Complete Suite ($5 Launch Special, regularly $29 — Unlocks InboxShield + VibeShield + CiteReady): https://shipbastion.com/#pricing
 - Companion Free Domain Tool — BrandShield v6.2 (100% Free Forever): https://brand.shipbastion.com/

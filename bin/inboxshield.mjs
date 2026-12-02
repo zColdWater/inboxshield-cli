@@ -12,15 +12,15 @@
  * Need instant copy-paste 5-registrar DNS fix records, auto-merged SPF flattening,
  * 50-domain online batch CSV & branded A4 PDF reports?
  *   Free Web Workbench: https://inbox.shipbastion.com
- *   Single-Domain Emergency Fix ($2 Launch Special, reg. $9): https://api.shipbastion.com/go/gumroad/inboxshield
+ *   Single-Domain Emergency Fix ($2 Launch Special, reg. $9): https://inbox.shipbastion.com/#pricing
  */
 
 import { auditDomain } from "../src/dns-engine.mjs";
 
 const VERSION = "7.0.0";
 const WEB_SCANNER = "https://inbox.shipbastion.com";
-const PRO_URL = "https://api.shipbastion.com/go/gumroad/inboxshield";
-const STACK_URL = "https://api.shipbastion.com/go/gumroad/launch-stack";
+const PRO_URL = "https://inbox.shipbastion.com/#pricing";
+const STACK_URL = "https://shipbastion.com/#pricing";
 
 const C = {
   reset: "\x1b[0m",
